@@ -38,4 +38,4 @@ The source code for these apps is private.
 
 ## Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/ahmad-rehan-501a31156) &nbsp;|&nbsp; [robbotech.web.app](https://robbotech.web.app) &nbsp;|&nbsp; [robbotech7171@gmail.com](mailto:robbotech7171@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/ahmad-rehan-501a31156) &nbsp;|&nbsp; [robbotech.web.app](https://robbotech.web.app) &nbsp;|&nbsp; [ahmadrehan7171@gmail.com](mailto:ahmadrehan7171@gmail.com)
