@@ -18,7 +18,7 @@ I'm an Android engineer with more than seven years in mobile development. In my 
     <td width="96"><img src="assets/math-games.png" alt="Math Games icon" width="72"></td>
     <td>
       <b>Math Games: Kids Times Tables</b><br>
-      Mini games, times tables from 1 to 20 and illustrated math stories for ages 4 to 10. It works offline and is built to Google Play's rules for kids' apps.<br>
+      Mini games, times tables from 1 to 20 and illustrated math stories for ages 4 to 10. It works offline and is built to Google Play's rules for kids' apps. Built with Faizan.<br>
       Flutter, Dart, GetX, Firebase<br>
       <a href="https://play.google.com/store/apps/details?id=com.robbotech.mathlearner">Google Play</a> &nbsp;|&nbsp; <a href="https://math-stars-kids.web.app">Website</a>
     </td>
